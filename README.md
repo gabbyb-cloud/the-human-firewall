@@ -1,48 +1,29 @@
 # The Human Firewall
 
-Think Before You Scroll — Episode 001
+A free educational simulation of everyday digital security decisions. No technical background or account required.
 
-Your decisions are your defense.
+[Play online](https://gabbyb-cloud.github.io/the-human-firewall/) · [Privacy](PRIVACY.md) · [Security](SECURITY.md)
 
-A free-to-play educational simulation of everyday digital security decisions. No technical background is required.
+## What it demonstrates
 
+- Interactive web development and educational design.
+- Fictional scenarios on phishing, suspicious QR codes, AI confidentiality and password hygiene.
+- Decision feedback, scoring and replay in a standalone browser experience.
 
-## Play online
+<a name="v10-release-verification"></a>
 
-[Play The Human Firewall](https://gabbyb-cloud.github.io/the-human-firewall/)
+## Release evidence
 
-Free educational gameplay. No account required.
+The December 29, 2026 release record documents matching deployed HTML hashes, enabled HTTPS enforcement, private vulnerability reporting, and sampled gameplay without additional network requests. A 400-pixel mobile viewport and basic keyboard interactions were inspected.
 
-## V1.0 release verification
+**Stack:** HTML · CSS · JavaScript. No backend, external dependencies or accounts.
 
-- All six repository files matched the approved release package before this documentation update.
-- Deployed HTML matched the approved local HTML using SHA-256.
-- HTTPS enforcement and private vulnerability reporting were enabled.
-- Sampled live gameplay generated no additional network requests after the initial page load.
-- Mobile presentation was inspected at a 400-pixel viewport.
+## Run locally
 
-These targeted checks are not a comprehensive security audit, accessibility certification or cross-browser assessment.
+Open `index.html` in a modern browser with JavaScript enabled. Choose quick or extended mission.
 
-## Play locally
+## Scope and license
 
-Open `index.html` in a modern browser with JavaScript enabled. Choose a quick mission (5 cases) or an extended mission (7 cases). Inspect fictional evidence, choose a response and read the explanation. Each correct answer earns 100 XP. Copy your result voluntarily or play again.
+Educational simulation using fictional evidence; not a professional security assessment or comprehensive security, accessibility or cross-browser audit. All rights reserved. Free educational gameplay and official public link sharing are permitted under [LICENSE](LICENSE); no broad open-source license is granted.
 
-## Topics
-
-Phishing, suspicious QR codes, AI confidentiality, authentication codes, software updates, invoice fraud and password hygiene.
-
-## Design
-
-Standalone HTML, CSS and JavaScript; no build step, external dependencies, accounts or application backend. See [Privacy](PRIVACY.md) and [Security](SECURITY.md).
-
-## Verification and limitations
-
-The preserved RC1 was manually exercised in Microsoft Edge, including both mission modes, scoring, replay, clipboard copying, basic keyboard interaction and sampled network activity. A 400-pixel emulated viewport was inspected. These checks are not comprehensive security, browser compatibility or accessibility certification. XP is displayed on progression; evidence may collapse after answering. Clipboard availability depends on the browser; manual copying is supported.
-
-The HTML retains its RC1 browser title to preserve the verified bytes. Public hosting and targeted post-deployment checks were completed on December 29, 2026.
-
-## License
-
-All rights reserved. Free educational gameplay and official public link sharing are permitted under the terms in [LICENSE](LICENSE). Public distribution by the owner remains subject to separate release approval. No broad open-source license is granted.
-
-Educational use only; quiz results are not professional security assessments.
+[Full release and gameplay verification](ENGINEERING_REFERENCE.md)
